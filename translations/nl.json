@@ -1,0 +1,7 @@
+{
+  "config": {
+    "step": {"user": {"title": "Bezoek BAS", "description": "Volg het verwachte baangebruik van Schiphol zoals gepubliceerd op bezoekbas.nl."}},
+    "abort": {"already_configured": "Al geconfigureerd"}
+  },
+  "options": {"step": {"init": {"data": {"scan_interval": "Ophaalinterval (minuten)"}}}}
+}

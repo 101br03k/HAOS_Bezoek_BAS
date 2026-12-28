@@ -1,0 +1,7 @@
+{
+  "config": {
+    "step": {"user": {"title": "Bezoek BAS", "description": "Track the expected runway use at Schiphol published on bezoekbas.nl."}},
+    "abort": {"already_configured": "Already configured"}
+  },
+  "options": {"step": {"init": {"data": {"scan_interval": "Poll interval (minutes)"}}}}
+}
